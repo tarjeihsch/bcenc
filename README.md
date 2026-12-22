@@ -39,4 +39,6 @@ BC5 encodes the red and green channels, which suits normal maps.
 
 ## License
 
-The encoder comes from [bc7enc_rdo](https://github.com/richgel999/bc7enc_rdo) by Richard Geldreich, Jr., available under MIT or public domain. See [LICENSE](LICENSE).
+bcenc is released under the MIT license. See [LICENSE](LICENSE).
+
+The encoder comes from [bc7enc_rdo](https://github.com/richgel999/bc7enc_rdo) by Richard Geldreich, Jr., available under MIT or public domain. See [LICENSE-bc7enc_rdo](LICENSE-bc7enc_rdo).
