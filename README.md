@@ -2,7 +2,7 @@
 
 A small command-line tool that compresses raw RGBA images into BC5 or BC7 GPU texture blocks.
 
-It is built without floating-point contraction, so the same image should compress to the same bytes on Windows and Linux.
+It is built without floating-point contraction, so the same image will compress to the same bytes on Windows and Linux.
 
 ## Build
 
